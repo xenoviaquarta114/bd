@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selamat Ulang Tahun, Putri!</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Background Particles -->
+  <div id="particles-container"></div>
+
+  <!-- Audio Player Element -->
+  <audio id="bgMusic" src="music.mp3" loop preload="auto"></audio>
+
+  <!-- Audio Toggle Button -->
+  <button id="audioToggle" class="audio-toggle" aria-label="Toggle Music">
+    <i data-lucide="play" id="icon-play" style="display:block; color:#aaa;"></i>
+    <i data-lucide="pause" id="icon-pause" style="display:none; color:#5C4B51;"></i>
+  </button>
+
+  <div class="app-container">
+
+    <!-- PAGE 1: HOME (GIFT) -->
+    <section id="home-page" class="page-enter">
+      <h1 class="home-title">Halo, Putri!</h1>
+      <p class="home-subtitle">
+        Hari ini adalah hari yang spesial buat kamu. Aku punya sesuatu untukmu, <br/>
+        semoga kamu suka ya!
+      </p>
+
+      <div class="gift-container" id="giftBox">
+        <div class="gift-box-detailed">
+          <div class="gift-box-lid" id="giftLid">
+            <div class="gift-bow"></div>
+          </div>
+          <div class="gift-box-body"></div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PAGE 2: WISHES -->
+    <section id="wishes-page" class="page-enter" style="display: none;">
+      <h2 class="wishes-title">
+        Selamat Ulang Tahun, Putri! 
+        <i data-lucide="sparkles" style="display:inline; color:#FF69B4; width:24px; height:24px;"></i>
+      </h2>
+      
+      <div class="glass-card wishes-card" style="min-height: 300px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+        
+        <div id="message-container" class="page-enter" style="margin-bottom: 1rem; width: 100%;">
+          <p id="wish-text" style="font-size: 1.6rem; font-family: var(--font-secondary); line-height: 1.6; margin-bottom: 2rem;">
+            <!-- Text goes here -->
+          </p>
+          
+          <div class="sticker-container" style="display: flex; justify-content: center; align-items: center; flex: 1;">
+            <img 
+              id="wish-image"
+              src="" 
+              alt="Sticker animasi" 
+              style="width: 100%; max-width: 280px; height: auto; max-height: 280px; object-fit: contain; filter: drop-shadow(0 5px 15px rgba(0,0,0,0.1));" 
+              referrerpolicy="no-referrer"
+              crossorigin="anonymous"
+            />
+          </div>
+        </div>
+
+        <button id="next-btn" class="btn-primary" style="margin-top: auto;">
+          Lanjut <i data-lucide="arrow-right" style="width:18px; height:18px; margin-left:8px;"></i>
+        </button>
+
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Main Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
